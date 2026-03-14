@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Lista de Tarefas</title>
+
+<script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+</head>
+
+<body>
+
+<div id="root"></div>
+
+<script type="text/babel">
+
+function ListaTarefas(){
+
+  return (
+    <>
+    <div style={{textAlign:"center", marginTop:"50px"}}>
+      <h1>Lista de Tarefas</h1>
+
+      <ul>
+        <li>Arrumar quarto</li>
+        <li>Lavar louças</li>
+        <li>Esfregar roupas</li>
+        <li>Ir para o curso</li>
+        <li>Voltar do curso</li>
+      </ul>
+    </div>
+    </>
+  );
+
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(<ListaTarefas />);
+
+</script>
+
+</body>
+</html>
